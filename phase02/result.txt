@@ -1,0 +1,45 @@
+===== PROJECT GENESIS v0.0.3 =====
+Architecture: 2 -> 2 -> 1
+Total parameters: 9
+Training target: XOR
+
+===== BEFORE TRAINING =====
+0, 0 -> H1: 0.389375 | H2: 0.587442 | Probability: 0.416770 | Prediction: 0 | Target: 0 | PASS
+0, 1 -> H1: 0.197829 | H2: 0.695581 | Probability: 0.359941 | Prediction: 0 | Target: 1 | FAIL
+1, 0 -> H1: 0.457332 | H2: 0.450122 | Probability: 0.457776 | Prediction: 0 | Target: 1 | FAIL
+1, 1 -> H1: 0.245814 | H2: 0.567771 | Probability: 0.393554 | Prediction: 0 | Target: 0 | PASS
+Accuracy: 50.00%
+
+===== TRAINING =====
+Epoch     0 | Loss: 0.71062633
+Epoch  1000 | Loss: 0.01922382
+Epoch  2000 | Loss: 0.00638772
+Epoch  3000 | Loss: 0.00380054
+Epoch  4000 | Loss: 0.00269908
+Epoch  5000 | Loss: 0.00209058
+Epoch  6000 | Loss: 0.00170508
+Epoch  7000 | Loss: 0.00143915
+Epoch  8000 | Loss: 0.00124470
+Epoch  9000 | Loss: 0.00109638
+
+===== LEARNED PARAMETERS =====
+H1 Weight 1    :   0.278854 ->   7.823367
+H1 Weight 2    :  -0.949978 ->  -8.002191
+H1 Bias        :  -0.449941 ->  -4.238264
+H2 Weight 1    :  -0.553579 ->  -7.554833
+H2 Weight 2    :   0.472942 ->   7.237530
+H2 Bias        :   0.353399 ->  -3.904921
+OUT Weight 1   :   0.784359 ->  14.713185
+OUT Weight 2   :  -0.826122 ->  14.823085
+OUT Bias       :  -0.156156 ->  -7.276112
+
+===== AFTER TRAINING =====
+0, 0 -> H1: 0.014227 | H2: 0.019745 | Probability: 0.001142 | Prediction: 0 | Target: 0 | PASS
+0, 1 -> H1: 0.000005 | H2: 0.965531 | Probability: 0.999121 | Prediction: 1 | Target: 1 | PASS
+1, 0 -> H1: 0.973015 | H2: 0.000011 | Probability: 0.999125 | Prediction: 1 | Target: 1 | PASS
+1, 1 -> H1: 0.011925 | H2: 0.014454 | Probability: 0.001021 | Prediction: 0 | Target: 0 | PASS
+Accuracy: 100.00%
+
+===== FINAL RESULT =====
+XOR LEARNING: SUCCESS
+===== EXPERIMENT COMPLETE =====

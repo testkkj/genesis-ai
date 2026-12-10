@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.0.3 - 2026-12-10
+
+### Phase 02: Multilayer Neural Network
+
+- Implemented a 2-2-1 neural network.
+- Increased trainable parameters to nine.
+- Implemented forward propagation.
+- Implemented manual backpropagation.
+- Demonstrated successful XOR classification.
+- Documented nonlinear feature transformations.
+
 ## v0.0.2 - 2026-12-10
 
 ### Phase 01: Binary Classification

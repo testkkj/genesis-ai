@@ -42,7 +42,7 @@ AI models using consumer hardware.
 |---|---|---:|
 | [00](phase00/) | Linear neuron | 2 |
 | [01](phase01/) | Binary classifier | 3 |
-| 02 | Multilayer neural network | 9 |
+| [02](phase02/) | Multilayer neural network | 9 |
 | 03 | Custom automatic differentiation | 9 |
 | 04 | Character bigram | 529 |
 | 05 | Sparse trigram | 2,254 |
