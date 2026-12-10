@@ -40,7 +40,7 @@ Genesis는 단 하나의 학습 가능한 인공 뉴런에서
 | [02](phase02/README.ko.md) | 다층 신경망 | 9 |
 | [03](phase03/README.ko.md) | 자체 자동 미분 | 9 |
 | [04](phase04/README.ko.md) | 문자 기반 Bigram | 529 |
-| 05 | Sparse Trigram | 2,254 |
+| [05](phase05/README.ko.md) | Sparse Trigram | 2,254 |
 | 후속 | 임베딩 | 미정 |
 | 후속 | Attention | 미정 |
 | 후속 | Transformer | 미정 |

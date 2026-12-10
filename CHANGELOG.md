@@ -1,5 +1,20 @@
 # Changelog
 
+## v0.0.6 - 2026-12-10
+
+### Phase 05: Sparse Trigram Language Model
+
+- Extended context length from one to two characters.
+- Implemented sparse context-specific logits.
+- Preserved 529 frozen bigram parameters.
+- Added 1725 trainable context parameters.
+- Reached 2254 total stored parameters.
+- Implemented bigram prior smoothing.
+- Implemented unseen-context backoff.
+- Reduced validation loss by 50.20 percent.
+- Achieved validation perplexity of 1.869154.
+- Verified context distinction and checkpoint restoration.
+
 ## v0.0.5 - 2026-12-10
 
 ### Phase 04: First Character Language Model

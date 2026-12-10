@@ -45,7 +45,7 @@ AI models using consumer hardware.
 | [02](phase02/) | Multilayer neural network | 9 |
 | [03](phase03/) | Custom automatic differentiation | 9 |
 | [04](phase04/) | Character bigram | 529 |
-| 05 | Sparse trigram | 2,254 |
+| [05](phase05/) | Sparse trigram | 2,254 |
 | Future | Neural embeddings | TBD |
 | Future | Self-attention | TBD |
 | Future | Transformer | TBD |

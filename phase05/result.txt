@@ -1,0 +1,102 @@
+===== PROJECT GENESIS v0.0.6 =====
+
+===== MODEL CONFIG =====
+Vocabulary: 23
+Observed contexts: 75
+Base parameters: 529
+New parameters: 1725
+Total parameters: 2254
+Context length: 2
+
+===== BASELINE: PHASE 04 =====
+Train loss: 1.25106945
+Validation loss: 1.25610692
+
+===== CONTEXT TRAINING =====
+Epoch  20 | Train: 0.66351390 | Validation: 0.67151676
+Epoch  40 | Train: 0.63713832 | Validation: 0.64460070
+Epoch  60 | Train: 0.62950643 | Validation: 0.63561951
+Epoch  80 | Train: 0.62617205 | Validation: 0.63133921
+Epoch 100 | Train: 0.62440594 | Validation: 0.62902583
+Epoch 120 | Train: 0.62334854 | Validation: 0.62766103
+Epoch 140 | Train: 0.62265977 | Validation: 0.62679362
+Epoch 160 | Train: 0.62218322 | Validation: 0.62620758
+Epoch 180 | Train: 0.62183824 | Validation: 0.62579205
+Epoch 200 | Train: 0.62157944 | Validation: 0.62548597
+
+===== FINAL COMPARISON =====
+Bigram train:    1.25106945
+Trigram train:   0.62157944
+Bigram val:      1.25610692
+Trigram val:     0.62548597
+Improvement: 50.20%
+Perplexity: 1.869154
+CONTEXT LEARNING: PASS
+
+===== CONTEXT TEST =====
+
+Context: 'th'
+  'e': 98.50%
+  ' ': 1.30%
+  'l': 0.01%
+
+Context: 'sh'
+  ' ': 55.56%
+  'e': 43.80%
+  'l': 0.03%
+
+Context: 'ca'
+  't': 78.38%
+  ' ': 16.48%
+  '.': 4.57%
+
+Context: 'ea'
+  '.': 56.86%
+  ' ': 24.72%
+  't': 17.58%
+
+CONTEXT DISTINCTION: PASS
+Unseen context: '\n '
+BACKOFF TEST: PASS
+
+===== BIGRAM GENERATION =====
+the s fishe like don oodon ca bithee theshe.
+a filimog d the s itheesilimiky.
+the firdooiky.
+a sin ithes she s lits matrdon sese iky.
+a ts mathe og.
+a.
+a 
+
+===== TRIGRAM GENERATION =====
+
+--- Sample 1 ---
+the sky.
+the rug skesun.
+the cathe sees on t sun the sun in a fishe ree.
+a bird sun.
+the don treeswis on the dog fis ms od.
+thes at in t og likes at lirli
+
+--- Sample 2 ---
+the cat sits a.
+t rug.
+a fon rd likea.
+a.
+the cat.
+the run t.
+the sky.
+the cats in the doon in.
+the sits the milkes a bishe dog a in the ma fis a ca the s
+
+--- Sample 3 ---
+the swikes ird.
+thesits a cathe d liky.
+the sun.
+a fisemis trees in the ses mion in the see seat sun the d.
+at s fog sh the skes ishe sky.
+a ca fis the ca
+
+MODEL SAVE: PASS
+MODEL RELOAD: PASS
+ALL TESTS PASSED
