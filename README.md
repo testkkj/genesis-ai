@@ -80,7 +80,33 @@ technical documentation, and experimental results.
 
 ## License
 
-License selection is pending.
+Project Genesis is licensed under the
+[GNU Affero General Public License v3.0](LICENSE)
+(AGPL-3.0-only).
+
+Copyright (c) 2026 testkkj.
+
+This license applies to the original project materials,
+including earlier development stages, to the extent
+that the contributors hold the applicable rights.
+
+## Open Development Philosophy
+
+- Everyone should be able to access artificial intelligence.
+- Everyone should be able to study, use, and improve it.
+- Commercial use is permitted under the license.
+- Modified covered software must comply with AGPL
+  source-code obligations when distributed or offered
+  for remote interaction under Section 13.
+- Model weights and training methods are openly shared.
+- The project seeks to reduce technological dependence
+  on any single individual or organization.
+
+The legal treatment of independently trained model
+weights and datasets requires separate consideration.
+
+Our goal is not merely to make AI accessible today,
+but to help keep it accessible as it evolves.
 
 ## AI-Assisted Development
 

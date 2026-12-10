@@ -1,3 +1,6 @@
+# Copyright (c) 2026 testkkj
+# SPDX-License-Identifier: AGPL-3.0-only
+
 # Project Genesis v0.0.3
 # Parameters: 9
 # Architecture: 2 -> 2 -> 1

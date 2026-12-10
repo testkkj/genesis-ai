@@ -1,3 +1,6 @@
+# Copyright (c) 2026 testkkj
+# SPDX-License-Identifier: AGPL-3.0-only
+
 # Project Genesis v0.0.5
 # Neural Character Bigram Language Model
 # Pure Python - No External Libraries

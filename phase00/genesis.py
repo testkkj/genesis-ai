@@ -1,3 +1,6 @@
+# Copyright (c) 2026 testkkj
+# SPDX-License-Identifier: AGPL-3.0-only
+
 # Project Genesis v0.0.1
 # Parameters: 2
 # Pure Python - No external libraries
