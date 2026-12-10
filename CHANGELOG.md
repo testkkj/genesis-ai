@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.0.8 - 2026-12-11
+
+- Implement single-head scaled dot-product attention.
+- Add trainable position embeddings and residual addition.
+- Extend context from two to four characters.
+- Verify manual attention gradients.
+- Reduce parameter count from 1487 to 1455.
+- Record validation loss regression and overfitting signs.
+- Add inference-only uniform attention ablation.
+- Preserve the final checkpoint and actual learning curves.
+
 ## v0.0.7
 
 - Add trainable character embeddings and shared MLP.

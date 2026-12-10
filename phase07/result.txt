@@ -1,0 +1,208 @@
+===== GENESIS v0.0.8 =====
+Architecture: Single-head Attention MLP
+Device: CPU
+Context: 4
+Embedding dimension: 8
+Hidden neurons: 32
+Attention heads: 1
+Parameters: 1455
+Epochs: 250
+Learning rate: 0.015
+Training transitions: 270
+Training contexts: 121
+Validation contexts: 72
+Unseen validation contexts: 1
+
+===== PARAMETER BREAKDOWN =====
+E: 184
+P: 32
+Q: 64
+K: 64
+V: 64
+W: 256
+b: 32
+U: 736
+c: 23
+
+===== GRADIENT CHECK =====
+E: gradient error 1.372e-11
+P: gradient error 1.665e-11
+Q: gradient error 1.553e-11
+K: gradient error 1.349e-10
+V: gradient error 1.575e-10
+W: gradient error 1.859e-11
+b: gradient error 3.027e-11
+U: gradient error 4.319e-12
+c: gradient error 8.963e-12
+Maximum error: 1.575e-10
+GRADIENT CHECK: PASS
+
+===== REPEATED TOKEN GRADIENT CHECK =====
+E: gradient error 1.610e-11
+P: gradient error 6.170e-13
+Q: gradient error 5.617e-11
+K: gradient error 2.200e-11
+V: gradient error 3.312e-11
+W: gradient error 1.899e-11
+b: gradient error 1.693e-11
+U: gradient error 3.194e-12
+c: gradient error 3.841e-12
+Maximum error: 5.617e-11
+GRADIENT CHECK: PASS
+
+===== TRAINING =====
+Epoch   0 | Train: 3.15778319 | Validation: 3.15731617
+Epoch  10 | Train: 2.46223612 | Validation: 2.46326408
+Epoch  20 | Train: 1.81748714 | Validation: 1.79151846
+Epoch  30 | Train: 1.40449580 | Validation: 1.41403479
+Epoch  40 | Train: 1.04295576 | Validation: 1.04723613
+Epoch  50 | Train: 0.75864814 | Validation: 0.78704443
+Epoch  60 | Train: 0.54336729 | Validation: 0.61399740
+Epoch  70 | Train: 0.41463502 | Validation: 0.50272009
+Epoch  80 | Train: 0.34229049 | Validation: 0.44698924
+Epoch  90 | Train: 0.30083946 | Validation: 0.44735839
+Epoch 100 | Train: 0.27764019 | Validation: 0.44934677
+Epoch 110 | Train: 0.26625687 | Validation: 0.46297080
+Epoch 120 | Train: 0.25573089 | Validation: 0.44835863
+Epoch 130 | Train: 0.25073953 | Validation: 0.44680757
+Epoch 140 | Train: 0.24780168 | Validation: 0.45296622
+Epoch 150 | Train: 0.24509820 | Validation: 0.45441804
+Epoch 160 | Train: 0.24281135 | Validation: 0.45332100
+Epoch 170 | Train: 0.24078236 | Validation: 0.45316568
+Epoch 180 | Train: 0.24042073 | Validation: 0.45142515
+Epoch 190 | Train: 0.24005820 | Validation: 0.47184320
+Epoch 200 | Train: 0.23821577 | Validation: 0.46585668
+Epoch 210 | Train: 0.23726644 | Validation: 0.45921743
+Epoch 220 | Train: 0.23667156 | Validation: 0.46397335
+Epoch 230 | Train: 0.23617732 | Validation: 0.46897904
+Epoch 240 | Train: 0.23578395 | Validation: 0.47012594
+Epoch 250 | Train: 0.23549086 | Validation: 0.47254065
+
+===== FINAL RESULTS =====
+Train loss: 0.23549086
+Validation loss: 0.47254065
+Perplexity: 1.604064
+Best recorded validation loss: 0.44680757
+Best recorded epoch: 130
+Checkpoint selection: FINAL EPOCH
+
+===== ATTENTION PARAMETER UPDATES =====
+E: L2 change 9.33677673
+P: L2 change 1.50236014
+Q: L2 change 3.52930105
+K: L2 change 3.35044391
+V: L2 change 4.81774336
+ATTENTION LEARNING: PASS
+
+===== PHASE 06 COMPARISON =====
+Previous validation loss: 0.43400862
+Current validation loss: 0.47254065
+Loss reduction: -8.88%
+Previous parameters: 1487
+Current parameters: 1455
+
+===== UNIFORM ATTENTION ABLATION =====
+Learned attention loss: 0.47254065
+Uniform attention loss: 3.12635189
+Loss difference: +2.65381124
+ABLATION: INFERENCE ONLY
+
+===== ATTENTION INSPECTION =====
+
+Context: 'the '
+  Position 't': 65.63%
+  Position 'h': 10.32%
+  Position 'e': 20.40%
+  Position ' ': 3.66%
+Next character predictions:
+  's': 40.00%
+  'd': 19.89%
+  'c': 19.80%
+
+Context: 'cat '
+  Position 'c': 19.53%
+  Position 'a': 17.67%
+  Position 't': 59.56%
+  Position ' ': 3.23%
+Next character predictions:
+  's': 67.05%
+  'l': 32.51%
+  't': 0.27%
+
+Context: 'dog '
+  Position 'd': 39.89%
+  Position 'o': 26.99%
+  Position 'g': 28.72%
+  Position ' ': 4.40%
+Next character predictions:
+  's': 66.37%
+  'l': 33.56%
+  'i': 0.03%
+
+Context: 'fish'
+  Position 'f': 99.95%
+  Position 'i': 0.00%
+  Position 's': 0.05%
+  Position 'h': 0.00%
+Next character predictions:
+  ' ': 99.31%
+  '.': 0.25%
+  'e': 0.21%
+
+Context: 'bird'
+  Position 'b': 2.04%
+  Position 'i': 2.03%
+  Position 'r': 56.00%
+  Position 'd': 39.93%
+Next character predictions:
+  ' ': 66.47%
+  '.': 33.26%
+  'a': 0.11%
+
+DYNAMIC ATTENTION: PASS
+CONTEXT DISTINCTION: PASS
+
+===== POSITION ORDER TEST =====
+POSITION SENSITIVITY: PASS
+
+===== GENERATED TEXT =====
+
+Sample 1:
+the sun is in the sea.
+t s.
+t s.
+t s.
+t
+a e bky.
+t s.
+t likes the sky.
+the cat likes the dog sits on a tree.
+the cat sits on
+
+Sample 2:
+the cat sees a bird.
+the rug.
+t s.
+t s.
+the sun is in the moon is in the dog sits on the sky.
+t
+a e mish swims in the cat.
+t
+
+Sample 3:
+the sun is in the sun.
+t
+a e mish likes the sun.
+the mat.
+the rug.
+the dog sits on the sun.
+t s.
+the sky.
+the cat sees a bir
+
+===== CHECKPOINT =====
+MODEL SAVE: PASS
+MODEL RELOAD: PASS
+Checkpoint bytes: 39444
+Elapsed: 11.449s
+CORE MODEL TESTS: PASS

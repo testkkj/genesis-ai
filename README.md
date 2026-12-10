@@ -1,6 +1,22 @@
 # Project Genesis
 
-## Latest Development - v0.0.7
+## Latest Development - v0.0.8
+
+[Phase 07: Single-head Attention](phase07/README.md)
+
+- Parameters: 1,455
+- Context length: 4
+- Validation loss: 0.47254065
+- Validation perplexity: 1.604064
+- Attention implementation and gradient tests passed.
+- Validation loss increased by 8.88% from Phase 06.
+- Negative experimental results are preserved.
+- Next phase: Transformer
+
+[Training log](phase07/result.txt) |
+[Learning curve](phase07/loss.svg)
+
+## Phase 06 - v0.0.7
 
 [Phase 06: Trainable Character Embeddings](phase06/README.md)
 

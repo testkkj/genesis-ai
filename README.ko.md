@@ -1,6 +1,22 @@
 # Project Genesis
 
-## 최신 개발 상태 - v0.0.7
+## 최신 개발 상태 - v0.0.8
+
+[Phase 07: 단일 헤드 Attention](phase07/README.ko.md)
+
+- 파라미터: 1,455개
+- 문맥 길이: 4글자
+- 검증 손실: 0.47254065
+- 검증 Perplexity: 1.604064
+- Attention 구현 및 기울기 검증 통과
+- 이전 모델 대비 검증 손실 8.88% 증가
+- 부정적 연구 결과도 그대로 보존
+- 다음 단계: Transformer
+
+[학습 기록](phase07/result.txt) |
+[학습 곡선](phase07/loss.svg)
+
+## Phase 06 - v0.0.7
 
 [Phase 06: 학습 가능한 문자 임베딩](phase06/README.ko.md)
 
