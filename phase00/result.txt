@@ -1,0 +1,26 @@
+===== BEFORE TRAINING =====
+Weight: -0.500000
+Bias:   0.200000
+Input 6 -> -2.800000
+Epoch    0 | Loss: 81.39000000
+Epoch  100 | Loss: 0.00023635
+Epoch  200 | Loss: 0.00003076
+Epoch  300 | Loss: 0.00000400
+Epoch  400 | Loss: 0.00000052
+Epoch  500 | Loss: 0.00000007
+Epoch  600 | Loss: 0.00000001
+Epoch  700 | Loss: 0.00000000
+Epoch  800 | Loss: 0.00000000
+Epoch  900 | Loss: 0.00000000
+
+===== AFTER TRAINING =====
+Weight: 2.000001
+Bias:   0.999996
+
+===== UNSEEN DATA TEST =====
+Input   6 -> 13.000002
+Input  10 -> 21.000007
+Input  50 -> 101.000048
+Input 100 -> 201.000100
+
+===== TRAINING COMPLETE =====
