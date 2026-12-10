@@ -1,0 +1,112 @@
+===== PROJECT GENESIS v0.0.5 =====
+
+===== MODEL CONFIG =====
+Vocabulary: 23
+Characters: '\n .abcdefghiklmnorstuwy'
+Parameters: 529
+Training tokens: 270
+Context length: 1
+TOKENIZER TEST: PASS
+
+===== BEFORE TRAINING =====
+Train loss: 3.13766314
+Validation loss: 3.13765588
+
+--- UNTRAINED GENERATION ---
+m
+dconu.g
+ci
+bmkcls
+soeaye..tlsokyfktmtlo cd c.dmffbdwmlaoafymkntrc
+edbwuengwhdckdlugcyi. .msg fykyt
+onkdm.hhwudibuudmla
+
+===== TRAINING =====
+Epoch  100 | Train: 1.41950123 | Validation: 1.42620730
+Epoch  200 | Train: 1.32122260 | Validation: 1.33185815
+Epoch  300 | Train: 1.28924789 | Validation: 1.29694383
+Epoch  400 | Train: 1.27448747 | Validation: 1.28083817
+Epoch  500 | Train: 1.26619430 | Validation: 1.27197957
+Epoch  600 | Train: 1.26092744 | Validation: 1.26642066
+Epoch  700 | Train: 1.25730074 | Validation: 1.26261500
+Epoch  800 | Train: 1.25465719 | Validation: 1.25984982
+Epoch  900 | Train: 1.25264748 | Validation: 1.25775188
+Epoch 1000 | Train: 1.25106945 | Validation: 1.25610692
+
+===== AFTER TRAINING =====
+Train loss: 1.25106945
+Validation loss: 1.25610692
+Validation perplexity: 3.511723
+LANGUAGE LEARNING: PASS
+
+===== NEXT CHARACTER PREDICTION =====
+
+Input: 't'
+  'h'  : 62.32%
+  ' '  : 12.31%
+  's'  : 12.31%
+  '.'  : 8.14%
+  'r'  : 3.97%
+
+Input: 'h'
+  'e'  : 87.93%
+  ' '  : 11.45%
+  'l'  : 0.03%
+  'd'  : 0.03%
+  'w'  : 0.03%
+
+Input: 'e'
+  ' '  : 55.39%
+  's'  : 22.06%
+  'e'  : 10.94%
+  'a'  : 7.24%
+  '.'  : 3.53%
+
+Input: 'a'
+  ' '  : 49.64%
+  't'  : 35.36%
+  '.'  : 13.92%
+  'r'  : 0.05%
+  'e'  : 0.05%
+
+Input: ' '
+  's'  : 23.03%
+  't'  : 15.33%
+  'i'  : 9.57%
+  'c'  : 7.64%
+  'l'  : 7.64%
+
+===== TRAINED GENERATION =====
+
+--- Sample 1 ---
+the sin mis litheea tsky.
+the litses se s sh ms it.
+athe irug sesese.
+the ca.
+t sky.
+thee sky.
+thesun rdoog cathe ca oon a.
+
+
+--- Sample 2 ---
+the cathe sik.
+th lilky.
+ts d.
+a ma d.
+athe trd.
+ts she.
+the don on in se ma swin msirug the oocatsise.
+athe min se a cathes
+
+--- Sample 3 ---
+the ts bishea.
+a iswird a lin.
+th ikeun thesis ts sin mses ts.
+the is the the se d.
+t sit.
+athes ms don a ca t s fog s at.
+t
+
+MODEL SAVE: PASS
+MODEL RELOAD: PASS
+ALL TESTS PASSED

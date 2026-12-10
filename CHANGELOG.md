@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.0.5 - 2026-12-10
+
+### Phase 04: First Character Language Model
+
+- Implemented character-level tokenization.
+- Implemented a 529-parameter neural bigram model.
+- Implemented numerically stable softmax.
+- Implemented categorical cross-entropy.
+- Implemented transition-count-based gradient calculation.
+- Introduced training and validation loss evaluation.
+- Achieved validation perplexity of 3.511723.
+- Implemented autoregressive text generation.
+- Added independent checkpoint-based inference.
+
 ## v0.0.4 - 2026-12-10
 
 ### Phase 03: Custom Automatic Differentiation
