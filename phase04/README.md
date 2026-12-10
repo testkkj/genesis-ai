@@ -388,3 +388,9 @@ to two characters using a sparse trigram model.
 
 Preserve the bigram model as a fallback
 for previously unseen contexts.
+
+## Learning Curve
+
+![Learning Curve](loss.svg)
+
+Generated directly from recorded experiment data.

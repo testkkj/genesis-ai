@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="500" viewBox="0 0 840 500">
+<rect width="840" height="500" rx="12" fill="#ffffff"/>
+<g font-family="Arial,sans-serif" fill="#172033">
+<text x="420" y="35" text-anchor="middle" font-size="23" font-weight="bold">Genesis Phase 01 - Learning Curve</text>
+<text x="420" y="60" text-anchor="middle" font-size="13" fill="#64748b">Log scale | Recorded experiment</text>
+<line x1="85" y1="390.0" x2="755" y2="390.0" stroke="#e2e8f0"/>
+<text x="75" y="394.0" text-anchor="end" font-size="12">1e-3</text>
+<line x1="85" y1="293.33333333333337" x2="755" y2="293.33333333333337" stroke="#e2e8f0"/>
+<text x="75" y="297.33333333333337" text-anchor="end" font-size="12">1e-2</text>
+<line x1="85" y1="196.66666666666669" x2="755" y2="196.66666666666669" stroke="#e2e8f0"/>
+<text x="75" y="200.66666666666669" text-anchor="end" font-size="12">1e-1</text>
+<line x1="85" y1="100.0" x2="755" y2="100.0" stroke="#e2e8f0"/>
+<text x="75" y="104.0" text-anchor="end" font-size="12">1e0</text>
+<line x1="85.0" y1="100" x2="85.0" y2="390" stroke="#e2e8f0"/>
+<text x="85.0" y="413" text-anchor="middle" font-size="12">0</text>
+<line x1="219.0" y1="100" x2="219.0" y2="390" stroke="#e2e8f0"/>
+<text x="219.0" y="413" text-anchor="middle" font-size="12">500</text>
+<line x1="353.0" y1="100" x2="353.0" y2="390" stroke="#e2e8f0"/>
+<text x="353.0" y="413" text-anchor="middle" font-size="12">1000</text>
+<line x1="487.0" y1="100" x2="487.0" y2="390" stroke="#e2e8f0"/>
+<text x="487.0" y="413" text-anchor="middle" font-size="12">1500</text>
+<line x1="621.0" y1="100" x2="621.0" y2="390" stroke="#e2e8f0"/>
+<text x="621.0" y="413" text-anchor="middle" font-size="12">2000</text>
+<line x1="755.0" y1="100" x2="755.0" y2="390" stroke="#e2e8f0"/>
+<text x="755.0" y="413" text-anchor="middle" font-size="12">2500</text>
+<path d="M85 100 V390 H755" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="420" y="440" text-anchor="middle" font-size="14">Epoch</text>
+<text x="22" y="245" transform="rotate(-90 22 245)" text-anchor="middle" font-size="14">Loss</text>
+<polyline points="85.00,111.80 219.00,213.42 353.00,241.05 487.00,257.87 621.00,269.95 755.00,279.37" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="85.00" cy="111.80" r="3.5" fill="#2563eb"/>
+<circle cx="219.00" cy="213.42" r="3.5" fill="#2563eb"/>
+<circle cx="353.00" cy="241.05" r="3.5" fill="#2563eb"/>
+<circle cx="487.00" cy="257.87" r="3.5" fill="#2563eb"/>
+<circle cx="621.00" cy="269.95" r="3.5" fill="#2563eb"/>
+<circle cx="755.00" cy="279.37" r="3.5" fill="#2563eb"/>
+<line x1="110" y1="80" x2="135" y2="80" stroke="#2563eb" stroke-width="3"/>
+<text x="142" y="84" font-size="13">AND</text>
+<polyline points="85.00,114.68 219.00,237.24 353.00,266.64 487.00,284.00 621.00,296.32 755.00,305.87" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="85.00" cy="114.68" r="3.5" fill="#dc2626"/>
+<circle cx="219.00" cy="237.24" r="3.5" fill="#dc2626"/>
+<circle cx="353.00" cy="266.64" r="3.5" fill="#dc2626"/>
+<circle cx="487.00" cy="284.00" r="3.5" fill="#dc2626"/>
+<circle cx="621.00" cy="296.32" r="3.5" fill="#dc2626"/>
+<circle cx="755.00" cy="305.87" r="3.5" fill="#dc2626"/>
+<line x1="300" y1="80" x2="325" y2="80" stroke="#dc2626" stroke-width="3"/>
+<text x="332" y="84" font-size="13">OR</text>
+<polyline points="85.00,114.68 219.00,115.39 353.00,115.39 487.00,115.39 621.00,115.39 755.00,115.39" fill="none" stroke="#059669" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="85.00" cy="114.68" r="3.5" fill="#059669"/>
+<circle cx="219.00" cy="115.39" r="3.5" fill="#059669"/>
+<circle cx="353.00" cy="115.39" r="3.5" fill="#059669"/>
+<circle cx="487.00" cy="115.39" r="3.5" fill="#059669"/>
+<circle cx="621.00" cy="115.39" r="3.5" fill="#059669"/>
+<circle cx="755.00" cy="115.39" r="3.5" fill="#059669"/>
+<line x1="490" y1="80" x2="515" y2="80" stroke="#059669" stroke-width="3"/>
+<text x="522" y="84" font-size="13">XOR</text>
+<text x="420" y="477" text-anchor="middle" font-size="12" fill="#64748b">Source: result.txt</text>
+</g></svg>

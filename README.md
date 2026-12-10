@@ -81,3 +81,7 @@ technical documentation, and experimental results.
 ## License
 
 License selection is pending.
+
+## AI-Assisted Development
+
+AI assistance is used for implementation guidance, documentation, and experimental analysis. The project maintainer executes and verifies the experiments on local hardware.

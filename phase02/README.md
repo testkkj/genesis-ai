@@ -239,3 +239,9 @@ feature transformations in neural networks.
 Implement a general-purpose scalar automatic
 differentiation engine and reusable neural
 network components.
+
+## Learning Curve
+
+![Learning Curve](loss.svg)
+
+Generated directly from recorded experiment data.

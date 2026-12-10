@@ -468,3 +468,9 @@ shared neural transformations.
 The next architectural goal is to move beyond
 independently trained context lookup tables
 toward distributed representations.
+
+## Learning Curve
+
+![Learning Curve](loss.svg)
+
+Generated directly from recorded experiment data.

@@ -215,3 +215,9 @@ two trainable parameters and basic Python.
 
 Introduce sigmoid activation, binary classification,
 and the structural limitations of a single neuron.
+
+## Learning Curve
+
+![Learning Curve](loss.svg)
+
+Generated directly from recorded experiment data.

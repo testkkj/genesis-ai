@@ -246,3 +246,9 @@ a multilayer architecture.
 Introduce hidden neurons, nonlinear feature
 transformations, and manual backpropagation
 to solve XOR.
+
+## Learning Curve
+
+![Learning Curve](loss.svg)
+
+Generated directly from recorded experiment data.

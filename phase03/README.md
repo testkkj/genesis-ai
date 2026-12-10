@@ -318,3 +318,9 @@ the model-development infrastructure improves.
 Implement the first character-level language model
 using next-character prediction, softmax,
 and categorical cross-entropy.
+
+## Learning Curve
+
+![Learning Curve](loss.svg)
+
+Generated directly from recorded experiment data.
