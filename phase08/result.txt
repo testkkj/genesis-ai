@@ -1,0 +1,208 @@
+===== GENESIS v0.0.9 =====
+Architecture: Decoder-only Transformer
+Device: CPU
+Transformer blocks: 1
+Context length: 4
+Embedding dimension: 16
+Attention heads: 2
+Head dimension: 8
+Feed-forward dimension: 32
+Normalization: Pre-LayerNorm + Final LayerNorm
+Activation: Tanh
+Optimizer: Adam
+Learning rate: 0.005
+Maximum epochs: 200
+Early stopping patience: 6
+Parameters: 3015
+
+===== PARAMETER BREAKDOWN =====
+E: 368
+P: 64
+Q: 256
+K: 256
+V: 256
+O: 256
+F: 512
+f: 32
+R: 512
+r: 16
+U: 368
+c: 23
+n1g: 16
+n1b: 16
+n2g: 16
+n2b: 16
+n3g: 16
+n3b: 16
+
+===== DATASET =====
+Training sentences: 12
+Validation sentences: 4
+Reserved test sentences: 4
+Training transitions: 270
+Training contexts: 121
+Unseen validation contexts: 1
+Training loss positions: FINAL POSITION PER WINDOW
+
+===== GRADIENT CHECK =====
+E: gradient error 8.481e-12
+P: gradient error 1.177e-12
+Q: gradient error 3.888e-12
+K: gradient error 2.470e-11
+V: gradient error 1.715e-11
+O: gradient error 3.522e-11
+F: gradient error 3.614e-11
+f: gradient error 2.356e-12
+R: gradient error 2.623e-12
+r: gradient error 1.599e-12
+U: gradient error 2.491e-11
+c: gradient error 1.583e-13
+n1g: gradient error 5.368e-12
+n1b: gradient error 5.718e-12
+n2g: gradient error 1.063e-11
+n2b: gradient error 3.522e-11
+n3g: gradient error 1.944e-11
+n3b: gradient error 1.214e-11
+Maximum error: 3.614e-11
+FULL GRADIENT CHECK: PASS
+
+===== INITIAL CAUSAL TEST =====
+Future token influence: 0.000e+00
+Prefix consistency error: 0.000e+00
+CAUSAL MASK: PASS
+MULTI-HEAD ATTENTION: PASS
+
+===== TRAINING =====
+Epoch   0 | Train: 3.19504147 | Validation: 3.21236129
+Epoch  10 | Train: 2.14285607 | Validation: 2.19668785
+Epoch  20 | Train: 1.53780842 | Validation: 1.60213149
+Epoch  30 | Train: 1.07851614 | Validation: 1.11949635
+Epoch  40 | Train: 0.78229497 | Validation: 0.86936924
+Epoch  50 | Train: 0.58563140 | Validation: 0.67080426
+Epoch  60 | Train: 0.45415183 | Validation: 0.55591241
+Epoch  70 | Train: 0.37503753 | Validation: 0.47463784
+Epoch  80 | Train: 0.32633348 | Validation: 0.44331895
+Epoch  90 | Train: 0.29898644 | Validation: 0.42252575
+Epoch 100 | Train: 0.27982989 | Validation: 0.39917322
+Epoch 110 | Train: 0.26938497 | Validation: 0.39552215
+Epoch 120 | Train: 0.26124033 | Validation: 0.39491080
+Epoch 130 | Train: 0.25782274 | Validation: 0.40065617
+Epoch 140 | Train: 0.25345147 | Validation: 0.39803538
+Epoch 150 | Train: 0.25028874 | Validation: 0.39167592
+Epoch 160 | Train: 0.24751844 | Validation: 0.39698551
+Epoch 170 | Train: 0.24551437 | Validation: 0.39298250
+Epoch 180 | Train: 0.24388583 | Validation: 0.39698641
+Epoch 190 | Train: 0.24363751 | Validation: 0.39539228
+Epoch 200 | Train: 0.24199677 | Validation: 0.40125052
+
+===== FINAL TRAINING STATE =====
+Last epoch: 200
+Last training loss: 0.24199677
+Last validation loss: 0.40125052
+
+===== PARAMETER LEARNING =====
+E: L2 change 2.37723313
+P: L2 change 0.50115837
+Q: L2 change 1.85541609
+K: L2 change 1.95212656
+V: L2 change 1.27173792
+O: L2 change 1.23526917
+F: L2 change 2.47172933
+f: L2 change 0.39781374
+R: L2 change 1.93536539
+r: L2 change 0.21956710
+U: L2 change 5.73331059
+c: L2 change 0.72385622
+n1g: L2 change 0.37650787
+n1b: L2 change 0.14456909
+n2g: L2 change 0.61604149
+n2b: L2 change 0.25572666
+n3g: L2 change 1.96016302
+n3b: L2 change 0.73897865
+PARAMETER UPDATES: PASS
+
+===== SELECTED CHECKPOINT =====
+Checkpoint selection: BEST VALIDATION
+Selected epoch: 150
+Train loss: 0.25028874
+Validation loss: 0.39167592
+Perplexity: 1.479458
+
+===== TRAINED CAUSAL TEST =====
+Future token influence: 0.000e+00
+Prefix consistency error: 0.000e+00
+CAUSAL MASK: PASS
+MULTI-HEAD ATTENTION: PASS
+
+===== HELD-OUT TEST =====
+Test transitions: 95
+Test contexts: 74
+Unseen test contexts: 10
+Test loss: 0.89629751
+Test perplexity: 2.450513
+Unseen test transitions: 10
+Unseen context test loss: 1.61105517
+TEST USED FOR CHECKPOINT SELECTION: NO
+
+===== PHASE 07 COMPARISON =====
+Previous validation loss: 0.47254065
+Current validation loss: 0.39167592
+Previous test loss: 1.40857753
+Current test loss: 0.89629751
+
+===== MULTI-HEAD INSPECTION =====
+Context: 'the '
+  Head 1: 42.75% 20.43% 23.28% 13.54%
+  Head 2: 12.02% 75.02% 7.93% 5.04%
+Context: 'cat '
+  Head 1: 39.62% 16.86% 28.05% 15.47%
+  Head 2: 11.27% 62.94% 19.53% 6.26%
+Context: 'dog '
+  Head 1: 33.35% 17.89% 35.05% 13.71%
+  Head 2: 9.08% 53.41% 20.59% 16.92%
+Context: 'fish'
+  Head 1: 17.06% 50.01% 11.33% 21.60%
+  Head 2: 14.91% 78.14% 5.57% 1.38%
+Context: 'bird'
+  Head 1: 32.92% 39.64% 12.05% 15.38%
+  Head 2: 7.96% 60.30% 27.20% 4.53%
+
+===== GENERATED TEXT =====
+
+Sample 1:
+the sun is in the sea.
+tn the moon is in the moon is in the cat sits on the rug.
+ton the dog sits on a tree.
+an sees a cat s
+
+Sample 2:
+the cat sees a ca ky.
+t
+ tta id is in the seky.
+tuon is in the mat.
+tn the cat.
+the sky.
+tuli.
+ knt.
+tule.
+mefed.
+mi kg the 
+
+Sample 3:
+the sun is in the sun.
+t 
+aa.
+.
+t
+te yky.
+tun is in the moon is in the dog sees a cat sits on a tree.
+re
+res on a tree.
+the 
+
+===== CHECKPOINT =====
+MODEL SAVE: PASS
+MODEL RELOAD: PASS
+Checkpoint bytes: 83235
+Elapsed: 36.768s
+CORE MODEL TESTS: PASS

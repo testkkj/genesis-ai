@@ -1,6 +1,18 @@
 # Project Genesis
 
-## 최신 개발 상태 - v0.0.8
+## 최신 개발 상태 - v0.0.9
+
+[Phase 08: 자체 Transformer](phase08/README.ko.md)
+
+- 파라미터: 3,015개
+- 검증 손실: 0.39167592
+- 독립 테스트 손실: 0.89629751
+- 수동 역전파 및 인과적 마스킹 검증 통과
+- 다음 목표: 1,000만 파라미터
+
+[학습 곡선](phase08/loss.svg)
+
+## Phase 07 - v0.0.8
 
 [Phase 07: 단일 헤드 Attention](phase07/README.ko.md)
 

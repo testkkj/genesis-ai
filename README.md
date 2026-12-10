@@ -1,6 +1,18 @@
 # Project Genesis
 
-## Latest Development - v0.0.8
+## Latest Development - v0.0.9
+
+[Phase 08: Decoder-only Transformer](phase08/README.md)
+
+- Parameters: 3,015
+- Validation loss: 0.39167592
+- Held-out test loss: 0.89629751
+- Manual gradients and causal tests passed.
+- Next objective: 10M parameters.
+
+[Learning curve](phase08/loss.svg)
+
+## Phase 07 - v0.0.8
 
 [Phase 07: Single-head Attention](phase07/README.md)
 

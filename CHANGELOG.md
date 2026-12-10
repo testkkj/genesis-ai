@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.0.9 - 2026-12-11
+
+- Implement decoder-only Transformer.
+- Add two-head causal self-attention.
+- Add LayerNorm, FFN and residual connections.
+- Verify manual gradients and causal consistency.
+- Add validation-based checkpoint selection.
+- Add held-out test evaluation.
+- Preserve bilingual documentation and learning curves.
+
 ## v0.0.8 - 2026-12-11
 
 - Implement single-head scaled dot-product attention.
