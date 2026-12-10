@@ -1,0 +1,72 @@
+===== PROJECT GENESIS v0.0.2 =====
+Parameters per model: 3
+
+===== AND TRAINING =====
+Epoch    0 | Loss: 0.75492957
+Epoch  500 | Loss: 0.06709601
+Epoch 1000 | Loss: 0.03474310
+Epoch 1500 | Loss: 0.02327438
+Epoch 2000 | Loss: 0.01745468
+Epoch 2500 | Loss: 0.01394725
+
+--- LEARNED PARAMETERS ---
+Weight 1: 8.234100
+Weight 2: 8.234100
+Bias:     -12.522264
+
+--- PREDICTION TEST ---
+0, 0 -> Probability: 0.000004 | Prediction: 0 | Target: 0 | PASS
+0, 1 -> Probability: 0.013544 | Prediction: 0 | Target: 0 | PASS
+1, 0 -> Probability: 0.013544 | Prediction: 0 | Target: 0 | PASS
+1, 1 -> Probability: 0.981034 | Prediction: 1 | Target: 1 | PASS
+
+Accuracy: 100.00%
+
+===== OR TRAINING =====
+Epoch    0 | Loss: 0.70492957
+Epoch  500 | Loss: 0.03803968
+Epoch 1000 | Loss: 0.01888442
+Epoch 1500 | Loss: 0.01248881
+Epoch 2000 | Loss: 0.00931268
+Epoch 2500 | Loss: 0.00741869
+
+--- LEARNED PARAMETERS ---
+Weight 1: 9.488755
+Weight 2: 9.488991
+Bias:     -4.281672
+
+--- PREDICTION TEST ---
+0, 0 -> Probability: 0.013631 | Prediction: 0 | Target: 0 | PASS
+0, 1 -> Probability: 0.994553 | Prediction: 1 | Target: 1 | PASS
+1, 0 -> Probability: 0.994552 | Prediction: 1 | Target: 1 | PASS
+1, 1 -> Probability: 1.000000 | Prediction: 1 | Target: 1 | PASS
+
+Accuracy: 100.00%
+
+===== XOR TRAINING =====
+Epoch    0 | Loss: 0.70492957
+Epoch  500 | Loss: 0.69314718
+Epoch 1000 | Loss: 0.69314718
+Epoch 1500 | Loss: 0.69314718
+Epoch 2000 | Loss: 0.69314718
+Epoch 2500 | Loss: 0.69314718
+
+--- LEARNED PARAMETERS ---
+Weight 1: -0.000000
+Weight 2: -0.000000
+Bias:     0.000000
+
+--- PREDICTION TEST ---
+0, 0 -> Probability: 0.500000 | Prediction: 1 | Target: 0 | FAIL
+0, 1 -> Probability: 0.500000 | Prediction: 1 | Target: 1 | PASS
+1, 0 -> Probability: 0.500000 | Prediction: 1 | Target: 1 | PASS
+1, 1 -> Probability: 0.500000 | Prediction: 1 | Target: 0 | FAIL
+
+Accuracy: 50.00%
+
+===== FINAL SUMMARY =====
+AND : 100.00%
+OR  : 100.00%
+XOR : 50.00%
+
+===== EXPERIMENT COMPLETE =====

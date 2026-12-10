@@ -41,7 +41,7 @@ AI models using consumer hardware.
 | Phase | Architecture | Parameters |
 |---|---|---:|
 | [00](phase00/) | Linear neuron | 2 |
-| 01 | Binary classifier | 3 |
+| [01](phase01/) | Binary classifier | 3 |
 | 02 | Multilayer neural network | 9 |
 | 03 | Custom automatic differentiation | 9 |
 | 04 | Character bigram | 529 |
