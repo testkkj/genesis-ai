@@ -1,5 +1,18 @@
 # Project Genesis
 
+## Latest Development - v0.0.7
+
+[Phase 06: Trainable Character Embeddings](phase06/README.md)
+
+- Architecture: Embedding MLP
+- Parameters: 1,487
+- Validation loss: 0.43400862
+- Validation perplexity: 1.543432
+- Next phase: Attention
+
+[Training log](phase06/result.txt) |
+[Learning curve](phase06/loss.svg)
+
 **Building Artificial Intelligence from Absolute Scratch**
 
 [한국어 문서](README.ko.md)

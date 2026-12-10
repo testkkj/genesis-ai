@@ -1,0 +1,121 @@
+===== GENESIS v0.0.7 =====
+Architecture: Embedding MLP
+Device: CPU
+Optimizer: Adam
+Context: 2
+Embedding dimension: 8
+Hidden neurons: 32
+Vocabulary: 23
+Parameters: 1487
+Training transitions: 270
+Training contexts: 75
+Unseen validation contexts: 0
+
+===== GRADIENT CHECK =====
+E: gradient error 2.212e-11
+W: gradient error 8.990e-12
+b: gradient error 1.508e-11
+U: gradient error 6.974e-11
+c: gradient error 8.856e-11
+GRADIENT CHECK: PASS
+
+===== SHARED EMBEDDING CHECK =====
+E: gradient error 2.239e-12
+W: gradient error 3.551e-11
+b: gradient error 1.312e-11
+U: gradient error 5.554e-13
+c: gradient error 5.115e-12
+GRADIENT CHECK: PASS
+
+===== TRAINING =====
+Epoch   0 | Train: 3.13649641 | Validation: 3.13428092
+Epoch  10 | Train: 2.10305757 | Validation: 2.11138248
+Epoch  20 | Train: 1.35038532 | Validation: 1.35663956
+Epoch  30 | Train: 0.89505892 | Validation: 0.86691558
+Epoch  40 | Train: 0.63778526 | Validation: 0.63269425
+Epoch  50 | Train: 0.51611557 | Validation: 0.51412567
+Epoch  60 | Train: 0.46909103 | Validation: 0.46561642
+Epoch  70 | Train: 0.45317755 | Validation: 0.45022039
+Epoch  80 | Train: 0.44720535 | Validation: 0.44127170
+Epoch  90 | Train: 0.44443812 | Validation: 0.43889760
+Epoch 100 | Train: 0.44289344 | Validation: 0.43818323
+Epoch 110 | Train: 0.44191207 | Validation: 0.43711393
+Epoch 120 | Train: 0.44121801 | Validation: 0.43675975
+Epoch 130 | Train: 0.44069021 | Validation: 0.43587914
+Epoch 140 | Train: 0.44027066 | Validation: 0.43549184
+Epoch 150 | Train: 0.43992756 | Validation: 0.43507952
+Epoch 160 | Train: 0.43964109 | Validation: 0.43482815
+Epoch 170 | Train: 0.43939839 | Validation: 0.43455782
+Epoch 180 | Train: 0.43919044 | Validation: 0.43436349
+Epoch 190 | Train: 0.43901067 | Validation: 0.43416804
+Epoch 200 | Train: 0.43885408 | Validation: 0.43400862
+
+===== FINAL RESULTS =====
+Train loss: 0.43885408
+Validation loss: 0.43400862
+Perplexity: 1.543432
+Embedding L2 change: 8.70415952
+EMBEDDING LEARNING: PASS
+
+===== PHASE 05 COMPARISON =====
+Previous validation loss: 0.62548597
+Current validation loss: 0.43400862
+Loss reduction: 30.61%
+Previous parameters: 2254
+Current parameters: 1487
+Parameter reduction: 34.03%
+
+===== CONTEXT TEST =====
+Context: 'th'
+  'e': 99.91%
+  ' ': 0.07%
+  'k': 0.02%
+Context: 'sh'
+  ' ': 99.54%
+  'e': 0.34%
+  'a': 0.10%
+Context: 'ca'
+  't': 99.89%
+  ' ': 0.05%
+  'a': 0.04%
+Context: 'ea'
+  '.': 99.83%
+  ' ': 0.17%
+  's': 0.00%
+Context: '\n '
+  'i': 90.68%
+  'l': 5.18%
+  'h': 2.74%
+CONTEXT DISTINCTION: PASS
+UNSEEN CONTEXT PREDICTION: PASS
+BIGRAM BACKOFF: NOT USED
+
+===== GENERATED TEXT =====
+
+Sample 1:
+the sun the milk.
+les on tree.
+likes on the cat likes on in a fish sky.
+le cat likes the dog swimsh sees the dog likes moon 
+
+Sample 2:
+the cat sits a cat sees a the cat likes the sun the sky.
+s on the sky.
+le mat.
+le moon in the sees on the rug.
+le sits on th
+
+Sample 3:
+the swims on the dog sits in the cat sky.
+likes the milk.
+likes on is the sky.
+le mood.
+the sea.
+lh likes foon the cat likes
+
+===== CHECKPOINT =====
+MODEL SAVE: PASS
+MODEL RELOAD: PASS
+Checkpoint bytes: 40201
+Elapsed: 4.586s
+CORE MODEL TESTS: PASS

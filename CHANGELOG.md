@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.0.7
+
+- Add trainable character embeddings and shared MLP.
+- Implement manual backpropagation and Adam.
+- Reduce parameters from 2254 to 1487.
+- Reduce validation loss from 0.62548597 to 0.43400862.
+- Verify gradients and checkpoint restoration.
+- Add bilingual documentation and learning curves.
+
 ## v0.0.6 - 2026-12-10
 
 ### Phase 05: Sparse Trigram Language Model

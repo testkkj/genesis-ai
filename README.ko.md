@@ -1,5 +1,18 @@
 # Project Genesis
 
+## 최신 개발 상태 - v0.0.7
+
+[Phase 06: 학습 가능한 문자 임베딩](phase06/README.ko.md)
+
+- 아키텍처: Embedding MLP
+- 파라미터: 1,487개
+- 검증 손실: 0.43400862
+- 검증 Perplexity: 1.543432
+- 다음 단계: Attention
+
+[학습 기록](phase06/result.txt) |
+[학습 곡선](phase06/loss.svg)
+
 **인공지능을 가장 기초적인 원리부터 직접 개발하는 프로젝트**
 
 [English](README.md)
