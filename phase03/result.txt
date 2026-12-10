@@ -1,0 +1,67 @@
+===== PROJECT GENESIS v0.0.4 =====
+
+===== AUTOGRAD UNIT TEST =====
+Result: 10.0
+Gradient A: 3.0
+Gradient B: 2.0
+Gradient C: 1.0
+Repeated variable test: PASS
+AUTOGRAD UNIT TEST: PASS
+
+===== MODEL STRUCTURE =====
+Architecture: [2, 2, 1]
+Parameters: 9
+
+===== GRADIENT CHECK =====
+Parameter 0: Analytic=-0.01208074 | Numerical=-0.01208074 | Error=0.0000000000
+Parameter 1: Analytic=-0.00561053 | Numerical=-0.00561053 | Error=0.0000000000
+Parameter 2: Analytic=-0.01256715 | Numerical=-0.01256715 | Error=0.0000000000
+Parameter 3: Analytic=0.00777095 | Numerical=0.00777095 | Error=0.0000000000
+Parameter 4: Analytic=0.00804448 | Numerical=0.00804448 | Error=0.0000000000
+Parameter 5: Analytic=0.01490151 | Numerical=0.01490151 | Error=0.0000000000
+Parameter 6: Analytic=-0.02889449 | Numerical=-0.02889449 | Error=0.0000000000
+Parameter 7: Analytic=-0.05525078 | Numerical=-0.05525078 | Error=0.0000000000
+Parameter 8: Analytic=-0.09298984 | Numerical=-0.09298984 | Error=0.0000000000
+Maximum error: 0.000000000008
+GRADIENT CHECK: PASS
+
+===== BEFORE TRAINING =====
+[0, 0] -> Probability: 0.416770 | Prediction: 0 | Target: 0
+[0, 1] -> Probability: 0.359941 | Prediction: 0 | Target: 1
+[1, 0] -> Probability: 0.457776 | Prediction: 0 | Target: 1
+[1, 1] -> Probability: 0.393554 | Prediction: 0 | Target: 0
+Accuracy: 50.00%
+
+===== TRAINING =====
+Epoch     0 | Loss: 0.71062633
+Epoch  1000 | Loss: 0.01922382
+Epoch  2000 | Loss: 0.00638772
+Epoch  3000 | Loss: 0.00380054
+Epoch  4000 | Loss: 0.00269908
+Epoch  5000 | Loss: 0.00209058
+Epoch  6000 | Loss: 0.00170508
+Epoch  7000 | Loss: 0.00143915
+Epoch  8000 | Loss: 0.00124470
+Epoch  9000 | Loss: 0.00109638
+
+===== AFTER TRAINING =====
+[0, 0] -> Probability: 0.001142 | Prediction: 0 | Target: 0
+[0, 1] -> Probability: 0.999121 | Prediction: 1 | Target: 1
+[1, 0] -> Probability: 0.999125 | Prediction: 1 | Target: 1
+[1, 1] -> Probability: 0.001021 | Prediction: 0 | Target: 0
+Accuracy: 100.00%
+XOR LEARNING: PASS
+
+===== MODEL SAVED =====
+File: genesis_model.json
+
+===== RELOADED MODEL =====
+[0, 0] -> Probability: 0.001142 | Prediction: 0 | Target: 0
+[0, 1] -> Probability: 0.999121 | Prediction: 1 | Target: 1
+[1, 0] -> Probability: 0.999125 | Prediction: 1 | Target: 1
+[1, 1] -> Probability: 0.001021 | Prediction: 0 | Target: 0
+Accuracy: 100.00%
+MODEL RELOAD: PASS
+
+===== ALL TESTS PASSED =====
+===== EXPERIMENT COMPLETE =====

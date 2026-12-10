@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.0.4 - 2026-12-10
+
+### Phase 03: Custom Automatic Differentiation
+
+- Implemented a scalar differentiation engine.
+- Implemented computational graph tracking.
+- Implemented reverse-mode gradient propagation.
+- Verified gradient accumulation.
+- Compared gradients with numerical differentiation.
+- Implemented reusable neural network components.
+- Added JSON model serialization and reload verification.
+- Preserved nine trainable parameters.
+
 ## v0.0.3 - 2026-12-10
 
 ### Phase 02: Multilayer Neural Network
