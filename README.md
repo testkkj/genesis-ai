@@ -1,5 +1,22 @@
 # Project Genesis
 
+## Resume Development
+
+This repository is the authoritative project record.
+
+- [Development instructions](AGENTS.md)
+- [Current development handoff](HANDOFF.md)
+- [Development history](CHANGELOG.md)
+
+New developers and AI coding assistants should read the
+instructions and handoff before implementing changes.
+
+The handoff records the current verified state, pending
+tasks, research decisions, limitations and next commands.
+
+It must be kept current so development can continue
+without previous conversations or proprietary AI memory.
+
 ## Latest Development - v0.0.9
 
 [Phase 08: Decoder-only Transformer](phase08/README.md)

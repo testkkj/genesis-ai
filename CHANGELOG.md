@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Add repository-based development continuity.
+- Add development instructions for AI coding agents.
+- Record the verified state and pending research roadmap.
+- Preserve the executable Phase 09-A environment probe.
+- Require ongoing handoff updates.
+- No model architecture or checkpoint changes.
+
 ## v0.0.9 - 2026-12-11
 
 - Implement decoder-only Transformer.
