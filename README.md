@@ -10,6 +10,11 @@
 - Manual gradients and causal tests passed.
 - Next objective: 10M parameters.
 
+The current model has one Transformer block and a
+four-character context window. Its experiments use
+small datasets and do not establish general language
+understanding capabilities.
+
 [Learning curve](phase08/loss.svg)
 
 ## Phase 07 - v0.0.8
@@ -55,7 +60,7 @@ a complete language model.
 The first model contains only two trainable
 parameters: one weight and one bias.
 
-No pretrained model weights are used.
+No external pretrained model weights are used.
 
 ## Motivation
 
@@ -79,18 +84,25 @@ AI models using consumer hardware.
 
 ## Development Roadmap
 
-| Phase | Architecture | Parameters |
-|---|---|---:|
-| [00](phase00/) | Linear neuron | 2 |
-| [01](phase01/) | Binary classifier | 3 |
-| [02](phase02/) | Multilayer neural network | 9 |
-| [03](phase03/) | Custom automatic differentiation | 9 |
-| [04](phase04/) | Character bigram | 529 |
-| [05](phase05/) | Sparse trigram | 2,254 |
-| Future | Neural embeddings | TBD |
-| Future | Self-attention | TBD |
-| Future | Transformer | TBD |
-| Milestone | Independent language model | 10M |
+| Phase | Architecture | Total parameters | Trainable parameters |
+|---|---|---:|---:|
+| [00](phase00/) | Linear neuron | 2 | 2 |
+| [01](phase01/) | Binary classifier | 3 | 3 |
+| [02](phase02/) | Multilayer neural network | 9 | 9 |
+| [03](phase03/) | Custom automatic differentiation | 9 | 9 |
+| [04](phase04/) | Character bigram | 529 | 529 |
+| [05](phase05/) | Sparse trigram | 2,254 | 1,725 |
+| [06](phase06/) | Trainable character embeddings | 1,487 | 1,487 |
+| [07](phase07/) | Single-head attention | 1,455 | 1,455 |
+| [08](phase08/) | Decoder-only Transformer | 3,015 | 3,015 |
+
+Phase 05 includes 529 frozen parameters from Phase 04.
+
+**Next milestone:** An independent language model
+with 10 million parameters.
+
+The next development objectives include efficient tensor
+operations, batch training, tokenization, and larger datasets.
 
 Development stages are documented and committed
 individually.
